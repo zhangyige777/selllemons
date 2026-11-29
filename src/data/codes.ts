@@ -22,7 +22,7 @@ export function getExpiredCodes(): GameCode[] {
 }
 
 export function getLastCheckedDate(): string {
-  return 'November 28, 2026'
+  return 'November 29, 2026'
 }
 
 export const noCodesMessage =
