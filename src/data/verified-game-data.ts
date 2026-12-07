@@ -8,22 +8,22 @@ export const robloxGame = {
   "description": "Sell Lemons 🍋. Make 💵💰🤑.\n\n🍋 Sell Lemons\n💵 Earn lots of cash\n💪 Unlock unique powers\n👽 Make lucrative deals\n🌌 Enter the %^REDACTED*$!\n\n❓ Did you know... You continue to earn 100% of your income offline! 💰\n\n👍 Like the game and join our community to receive absolutely nothing at all!*\n*Except for the knowledge that you made the developers very happy. :)",
   "creatorName": "BloxByte Games",
   "creatorType": "Group",
-  "playing": 4979,
-  "visits": 508482109,
-  "favoritedCount": 554710,
+  "playing": 3609,
+  "visits": 508934220,
+  "favoritedCount": 555714,
   "maxPlayers": 10,
   "created": "2025-03-17T23:31:17.017Z",
   "updated": "2026-12-04T18:08:49.278Z",
   "genre": "Simulation",
   "subgenre": "Tycoon",
   "canonicalUrlPath": "/games/79268393072444/Sell-Lemons",
-  "checkedAt": "2026-12-06T08:31:49.166Z"
+  "checkedAt": "2026-12-07T09:26:20.782Z"
 } as const
 
 export const robloxVotes = {
-  "upVotes": 379053,
-  "downVotes": 22904,
-  "checkedAt": "2026-12-06T08:31:49.166Z"
+  "upVotes": 379320,
+  "downVotes": 22919,
+  "checkedAt": "2026-12-07T09:26:20.782Z"
 } as const
 
 export const robloxBadges = [
@@ -34,9 +34,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:20:19.576+00:00",
     "updated": "2026-05-13T21:20:19.576+00:00",
-    "awardedCount": 55510923,
-    "pastDayAwardedCount": 73429,
-    "winRatePercentage": 0.595
+    "awardedCount": 55572599,
+    "pastDayAwardedCount": 59284,
+    "winRatePercentage": 0.543
   },
   {
     "id": 798229121420564,
@@ -45,9 +45,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:21:02.153+00:00",
     "updated": "2026-05-13T21:21:02.153+00:00",
-    "awardedCount": 49060585,
-    "pastDayAwardedCount": 62819,
-    "winRatePercentage": 0.509
+    "awardedCount": 49113697,
+    "pastDayAwardedCount": 51118,
+    "winRatePercentage": 0.469
   },
   {
     "id": 1670501100924687,
@@ -56,9 +56,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:21:18.539+00:00",
     "updated": "2026-05-13T21:21:18.539+00:00",
-    "awardedCount": 37652389,
-    "pastDayAwardedCount": 44134,
-    "winRatePercentage": 0.358
+    "awardedCount": 37690545,
+    "pastDayAwardedCount": 36834,
+    "winRatePercentage": 0.338
   },
   {
     "id": 846427648664068,
@@ -67,9 +67,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:21:38.422+00:00",
     "updated": "2026-05-13T21:21:38.422+00:00",
-    "awardedCount": 22127034,
-    "pastDayAwardedCount": 21397,
-    "winRatePercentage": 0.173
+    "awardedCount": 22146789,
+    "pastDayAwardedCount": 19098,
+    "winRatePercentage": 0.175
   },
   {
     "id": 239648239068938,
@@ -78,9 +78,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:21:57.039+00:00",
     "updated": "2026-05-13T21:21:57.039+00:00",
-    "awardedCount": 10330859,
-    "pastDayAwardedCount": 8428,
-    "winRatePercentage": 0.068
+    "awardedCount": 10339094,
+    "pastDayAwardedCount": 7974,
+    "winRatePercentage": 0.073
   },
   {
     "id": 4335425379555311,
@@ -89,9 +89,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:22:25.757+00:00",
     "updated": "2026-05-13T21:22:25.757+00:00",
-    "awardedCount": 5909286,
-    "pastDayAwardedCount": 4145,
-    "winRatePercentage": 0.034
+    "awardedCount": 5913381,
+    "pastDayAwardedCount": 3972,
+    "winRatePercentage": 0.036
   },
   {
     "id": 1961627089785243,
@@ -100,9 +100,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:23:27.607+00:00",
     "updated": "2026-05-13T21:23:27.607+00:00",
-    "awardedCount": 3309936,
-    "pastDayAwardedCount": 2229,
-    "winRatePercentage": 0.018
+    "awardedCount": 3312141,
+    "pastDayAwardedCount": 2137,
+    "winRatePercentage": 0.02
   },
   {
     "id": 1703862948070410,
@@ -111,9 +111,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:23:45.522+00:00",
     "updated": "2026-05-13T21:23:45.522+00:00",
-    "awardedCount": 1664393,
-    "pastDayAwardedCount": 1261,
-    "winRatePercentage": 0.01
+    "awardedCount": 1665659,
+    "pastDayAwardedCount": 1216,
+    "winRatePercentage": 0.011
   },
   {
     "id": 4440938742680782,
@@ -122,9 +122,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:24:46.557+00:00",
     "updated": "2026-05-13T21:24:46.557+00:00",
-    "awardedCount": 46238281,
-    "pastDayAwardedCount": 58035,
-    "winRatePercentage": 0.47
+    "awardedCount": 46287390,
+    "pastDayAwardedCount": 47315,
+    "winRatePercentage": 0.434
   },
   {
     "id": 1896495343286922,
@@ -133,9 +133,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:25:10.313+00:00",
     "updated": "2026-05-13T21:25:10.313+00:00",
-    "awardedCount": 41477945,
-    "pastDayAwardedCount": 50198,
-    "winRatePercentage": 0.407
+    "awardedCount": 41520761,
+    "pastDayAwardedCount": 41285,
+    "winRatePercentage": 0.378
   },
   {
     "id": 3733621909108985,
@@ -144,9 +144,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:25:38.477+00:00",
     "updated": "2026-05-13T21:27:56.828+00:00",
-    "awardedCount": 35266764,
-    "pastDayAwardedCount": 39545,
-    "winRatePercentage": 0.32
+    "awardedCount": 35301186,
+    "pastDayAwardedCount": 33233,
+    "winRatePercentage": 0.305
   },
   {
     "id": 3422658647150754,
@@ -155,9 +155,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:35:27.148+00:00",
     "updated": "2026-05-13T21:35:27.148+00:00",
-    "awardedCount": 7702983,
-    "pastDayAwardedCount": 5729,
-    "winRatePercentage": 0.046
+    "awardedCount": 7708685,
+    "pastDayAwardedCount": 5504,
+    "winRatePercentage": 0.05
   },
   {
     "id": 2539875741824246,
@@ -166,9 +166,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:35:54.939+00:00",
     "updated": "2026-05-13T21:35:54.939+00:00",
-    "awardedCount": 2473937,
-    "pastDayAwardedCount": 1714,
-    "winRatePercentage": 0.014
+    "awardedCount": 2475645,
+    "pastDayAwardedCount": 1656,
+    "winRatePercentage": 0.015
   },
   {
     "id": 2219643958762445,
@@ -177,9 +177,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:36:14.723+00:00",
     "updated": "2026-05-13T21:36:14.723+00:00",
-    "awardedCount": 1017719,
-    "pastDayAwardedCount": 904,
-    "winRatePercentage": 0.007
+    "awardedCount": 1018592,
+    "pastDayAwardedCount": 846,
+    "winRatePercentage": 0.008
   },
   {
     "id": 752572950495939,
@@ -188,8 +188,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:37:44.736+00:00",
     "updated": "2026-05-13T21:37:44.736+00:00",
-    "awardedCount": 505764,
-    "pastDayAwardedCount": 513,
+    "awardedCount": 506251,
+    "pastDayAwardedCount": 473,
     "winRatePercentage": 0.004
   },
   {
@@ -199,8 +199,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:38:58.774+00:00",
     "updated": "2026-05-13T21:38:58.774+00:00",
-    "awardedCount": 48354,
-    "pastDayAwardedCount": 62,
+    "awardedCount": 48412,
+    "pastDayAwardedCount": 55,
     "winRatePercentage": 0.001
   },
   {
@@ -210,9 +210,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:41:07.025+00:00",
     "updated": "2026-05-13T21:41:07.025+00:00",
-    "awardedCount": 13850475,
-    "pastDayAwardedCount": 12140,
-    "winRatePercentage": 0.098
+    "awardedCount": 13861813,
+    "pastDayAwardedCount": 10972,
+    "winRatePercentage": 0.101
   },
   {
     "id": 1527780026429423,
@@ -221,8 +221,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:41:23.56+00:00",
     "updated": "2026-05-13T21:41:23.56+00:00",
-    "awardedCount": 340256,
-    "pastDayAwardedCount": 384,
+    "awardedCount": 340584,
+    "pastDayAwardedCount": 316,
     "winRatePercentage": 0.003
   },
   {
@@ -232,9 +232,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:40:01.012+00:00",
     "updated": "2026-05-13T21:40:01.012+00:00",
-    "awardedCount": 15394224,
-    "pastDayAwardedCount": 12998,
-    "winRatePercentage": 0.105
+    "awardedCount": 15406360,
+    "pastDayAwardedCount": 11736,
+    "winRatePercentage": 0.108
   },
   {
     "id": 2744375491202297,
@@ -243,8 +243,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:40:19.599+00:00",
     "updated": "2026-05-13T21:40:19.599+00:00",
-    "awardedCount": 3603092,
-    "pastDayAwardedCount": 2543,
+    "awardedCount": 3605518,
+    "pastDayAwardedCount": 2343,
     "winRatePercentage": 0.021
   },
   {
@@ -254,9 +254,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:40:49.778+00:00",
     "updated": "2026-05-15T21:08:34.8+00:00",
-    "awardedCount": 352845,
-    "pastDayAwardedCount": 420,
-    "winRatePercentage": 0.003
+    "awardedCount": 353255,
+    "pastDayAwardedCount": 399,
+    "winRatePercentage": 0.004
   },
   {
     "id": 1821897696658305,
@@ -265,8 +265,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:41:41.813+00:00",
     "updated": "2026-05-13T21:41:41.813+00:00",
-    "awardedCount": 3094168,
-    "pastDayAwardedCount": 1725,
+    "awardedCount": 3095745,
+    "pastDayAwardedCount": 1527,
     "winRatePercentage": 0.014
   },
   {
@@ -276,9 +276,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:42:03.754+00:00",
     "updated": "2026-05-14T16:01:21.252+00:00",
-    "awardedCount": 1385827,
-    "pastDayAwardedCount": 476,
-    "winRatePercentage": 0.004
+    "awardedCount": 1386365,
+    "pastDayAwardedCount": 516,
+    "winRatePercentage": 0.005
   },
   {
     "id": 3444101164439056,
@@ -287,8 +287,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-05-13T21:52:37.973+00:00",
     "updated": "2026-05-15T21:07:22.34+00:00",
-    "awardedCount": 45896,
-    "pastDayAwardedCount": 56,
+    "awardedCount": 45948,
+    "pastDayAwardedCount": 49,
     "winRatePercentage": 0
   },
   {
@@ -298,8 +298,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-08-10T22:48:36.454+00:00",
     "updated": "2026-08-21T23:07:43.403+00:00",
-    "awardedCount": 44731,
-    "pastDayAwardedCount": 0,
+    "awardedCount": 44732,
+    "pastDayAwardedCount": 1,
     "winRatePercentage": 0
   },
   {
@@ -309,9 +309,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:14:19.802+00:00",
     "updated": "2026-10-02T20:49:44.281+00:00",
-    "awardedCount": 98915,
-    "pastDayAwardedCount": 1573,
-    "winRatePercentage": 0.013
+    "awardedCount": 100281,
+    "pastDayAwardedCount": 1325,
+    "winRatePercentage": 0.012
   },
   {
     "id": 4097894705863980,
@@ -320,8 +320,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:15:47.567+00:00",
     "updated": "2026-10-02T20:49:34.532+00:00",
-    "awardedCount": 83768,
-    "pastDayAwardedCount": 1273,
+    "awardedCount": 84884,
+    "pastDayAwardedCount": 1077,
     "winRatePercentage": 0.01
   },
   {
@@ -331,8 +331,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:16:19.307+00:00",
     "updated": "2026-10-02T20:49:24.583+00:00",
-    "awardedCount": 70048,
-    "pastDayAwardedCount": 1010,
+    "awardedCount": 70995,
+    "pastDayAwardedCount": 919,
     "winRatePercentage": 0.008
   },
   {
@@ -342,9 +342,9 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:31:25.743+00:00",
     "updated": "2026-10-02T20:49:13.325+00:00",
-    "awardedCount": 50100,
-    "pastDayAwardedCount": 675,
-    "winRatePercentage": 0.005
+    "awardedCount": 50756,
+    "pastDayAwardedCount": 639,
+    "winRatePercentage": 0.006
   },
   {
     "id": 1974323385543305,
@@ -353,8 +353,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:31:54.024+00:00",
     "updated": "2026-10-02T20:49:01.843+00:00",
-    "awardedCount": 33524,
-    "pastDayAwardedCount": 433,
+    "awardedCount": 33921,
+    "pastDayAwardedCount": 385,
     "winRatePercentage": 0.004
   },
   {
@@ -364,8 +364,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:34:29.117+00:00",
     "updated": "2026-10-02T20:48:51.228+00:00",
-    "awardedCount": 21235,
-    "pastDayAwardedCount": 215,
+    "awardedCount": 21464,
+    "pastDayAwardedCount": 225,
     "winRatePercentage": 0.002
   },
   {
@@ -375,8 +375,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-17T23:34:56.337+00:00",
     "updated": "2026-10-02T20:48:41.652+00:00",
-    "awardedCount": 11350,
-    "pastDayAwardedCount": 115,
+    "awardedCount": 11455,
+    "pastDayAwardedCount": 103,
     "winRatePercentage": 0.001
   },
   {
@@ -386,8 +386,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-18T02:01:51.638+00:00",
     "updated": "2026-10-02T20:48:30.381+00:00",
-    "awardedCount": 9223,
-    "pastDayAwardedCount": 81,
+    "awardedCount": 9305,
+    "pastDayAwardedCount": 79,
     "winRatePercentage": 0.001
   },
   {
@@ -397,8 +397,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-18T02:03:06.732+00:00",
     "updated": "2026-10-02T20:48:21.523+00:00",
-    "awardedCount": 4196,
-    "pastDayAwardedCount": 25,
+    "awardedCount": 4228,
+    "pastDayAwardedCount": 31,
     "winRatePercentage": 0
   },
   {
@@ -408,8 +408,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-18T02:04:13.125+00:00",
     "updated": "2026-10-02T20:48:11.579+00:00",
-    "awardedCount": 372,
-    "pastDayAwardedCount": 4,
+    "awardedCount": 378,
+    "pastDayAwardedCount": 6,
     "winRatePercentage": 0
   },
   {
@@ -419,8 +419,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-09-18T02:10:30.33+00:00",
     "updated": "2026-10-02T20:47:59.028+00:00",
-    "awardedCount": 4242,
-    "pastDayAwardedCount": 40,
+    "awardedCount": 4283,
+    "pastDayAwardedCount": 39,
     "winRatePercentage": 0
   },
   {
@@ -430,8 +430,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-10-01T21:09:44.968+00:00",
     "updated": "2026-10-01T21:09:44.968+00:00",
-    "awardedCount": 4120,
-    "pastDayAwardedCount": 25,
+    "awardedCount": 4146,
+    "pastDayAwardedCount": 26,
     "winRatePercentage": 0
   },
   {
@@ -441,8 +441,8 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-10-15T15:42:45.443+00:00",
     "updated": "2026-10-16T01:29:20.663+00:00",
-    "awardedCount": 1195159,
-    "pastDayAwardedCount": 47,
+    "awardedCount": 1195187,
+    "pastDayAwardedCount": 28,
     "winRatePercentage": 0
   },
   {
@@ -452,7 +452,7 @@ export const robloxBadges = [
     "enabled": true,
     "created": "2026-10-15T15:41:26.878+00:00",
     "updated": "2026-10-15T15:46:19.613+00:00",
-    "awardedCount": 59340,
+    "awardedCount": 59345,
     "pastDayAwardedCount": 5,
     "winRatePercentage": 0
   }
@@ -546,5 +546,5 @@ export const contentUnlocks = [
 ] as const
 
 export function getVerifiedGameDataDate(): string {
-  return 'December 6, 2026'
+  return 'December 7, 2026'
 }
