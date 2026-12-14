@@ -9,10 +9,10 @@ export const sourceWatch = [
     "use": "Game description, update notes, codes, badges, keys, and gamepasses when visible.",
     "ok": true,
     "status": 200,
-    "checkedAt": "2026-12-13T14:07:53.541Z",
-    "responseMs": 330,
-    "contentLength": 33903,
-    "hash": "2c8276e153142d6a35a2a171968efe8dc263847881b39924c846ffcfe99990a4",
+    "checkedAt": "2026-12-14T15:15:19.005Z",
+    "responseMs": 1309,
+    "contentLength": 33898,
+    "hash": "0cae4a68f27b71b3d9dc93da7330f349deb1e8db83eec12698c824a0bcd2f0c6",
     "changed": true
   },
   {
@@ -22,8 +22,8 @@ export const sourceWatch = [
     "use": "Search demand only; never a source for game facts.",
     "ok": false,
     "status": 429,
-    "checkedAt": "2026-12-13T14:07:53.653Z",
-    "responseMs": 111,
+    "checkedAt": "2026-12-14T15:15:19.166Z",
+    "responseMs": 161,
     "contentLength": 465,
     "hash": "1e0b1aaee4c321f7ae0b3b216083295947f578dfed3dca124cdae8e0d3854259",
     "changed": false
@@ -31,5 +31,5 @@ export const sourceWatch = [
 ] as const
 
 export function getLastSourceCheckDate(): string {
-  return 'December 13, 2026'
+  return 'December 14, 2026'
 }
